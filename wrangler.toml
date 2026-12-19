@@ -99,8 +99,8 @@ deleted_classes = ["DiagnosticsSampler"]
 
 [[env.ravelloh.d1_databases]]
 binding = "DB"
-database_name = "insightflare"
-database_id = "391c1df6-dd3f-44f0-991c-63c7873b7d6a"
+database_name = "71d1a4e1-bd28-4c3a-b0b2-bad99e3d7300"
+database_id = "adc92488a3b54c84bc04549668f1a3d0"
 migrations_dir = "./migrations"
 
 [[env.ravelloh.kv_namespaces]]
